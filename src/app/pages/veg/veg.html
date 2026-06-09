@@ -1,0 +1,19 @@
+<section class="menu-page">
+  <div class="heading">
+    <p>Pure Veg</p>
+    <h2>Delicious Vegetarian Food</h2>
+  </div>
+
+  <div class="food-grid">
+    <div class="food-card" *ngFor="let food of foods">
+      <div class="food-icon">{{ food.icon }}</div>
+      <h3>{{ food.name }}</h3>
+      <p>Freshly prepared with premium ingredients.</p>
+
+      <div class="bottom">
+        <span>₹{{ food.price }}</span>
+        <button type="button" (click)="addFood(food)">Add</button>
+      </div>
+    </div>
+  </div>
+</section>

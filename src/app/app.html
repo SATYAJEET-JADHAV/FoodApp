@@ -1,0 +1,30 @@
+<header class="navbar">
+  <div class="logo" routerLink="/landing">
+    <span class="logo-icon">🍽️</span>
+    <span>Zomato</span>
+  </div>
+
+  <nav class="nav-links">
+    <a routerLink="/landing" routerLinkActive="active">Landing</a>
+    <a routerLink="/home" routerLinkActive="active">Home</a>
+    <a routerLink="/veg" routerLinkActive="active">Veg</a>
+    <a routerLink="/nonveg" routerLinkActive="active">Non-Veg</a>
+    <a routerLink="/drinks" routerLinkActive="active">Drinks</a>
+    <a routerLink="/gallery" routerLinkActive="active">Gallery</a>
+    <a routerLink="/about" routerLinkActive="active">About</a>
+  </nav>
+
+  <div class="nav-actions">
+    <a routerLink="/cart" class="cart-btn">
+      🛒 Cart
+      <span class="cart-count">{{ cartService.getCartCount() }}</span>
+    </a>
+
+    <a routerLink="/login" class="login-btn">Login</a>
+    <a routerLink="/signup" class="signup-btn">Sign Up</a>
+  </div>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>

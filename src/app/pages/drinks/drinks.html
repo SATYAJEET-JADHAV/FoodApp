@@ -1,0 +1,19 @@
+<section class="menu-page">
+  <div class="heading">
+    <p>Refreshing Drinks</p>
+    <h2>Cool Drinks And Beverages</h2>
+  </div>
+
+  <div class="food-grid">
+    <div class="food-card" *ngFor="let drink of drinks">
+      <div class="food-icon">{{ drink.icon }}</div>
+      <h3>{{ drink.name }}</h3>
+      <p>Chilled, refreshing and perfect with your meal.</p>
+
+      <div class="bottom">
+        <span>₹{{ drink.price }}</span>
+        <button type="button" (click)="addDrink(drink)">Add</button>
+      </div>
+    </div>
+  </div>
+</section>
